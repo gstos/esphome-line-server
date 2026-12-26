@@ -22,11 +22,6 @@
 
 using esphome::line_server::RingBuffer;
 
-enum class UartState {
-    Free,
-    WaitingResponse,
-    WaitingKeepAlive
-  };
 
 class LineServerComponent : public esphome::Component {
 public:
